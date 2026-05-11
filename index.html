@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funto's Fabulous 50th — Formal Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: #0e0b1a;
+      font-family: 'DM Sans', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: -200px; left: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(127,119,221,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    body::after {
+      content: '';
+      position: fixed;
+      bottom: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(212,83,126,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .invite {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 580px;
+      background: rgba(255,255,255,0.03);
+      border: 0.5px solid rgba(255,255,255,0.12);
+      border-radius: 24px;
+      overflow: hidden;
+      animation: fadeUp 0.8s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Top band */
+    .top-band {
+      background: linear-gradient(135deg, #7F77DD 0%, #D4537E 55%, #D85A30 100%);
+      padding: 2.75rem 2.5rem 2.25rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .top-band::before {
+      content: '';
+      position: absolute;
+      top: -50px; left: -50px;
+      width: 200px; height: 200px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 50%;
+    }
+    .top-band::after {
+      content: '';
+      position: absolute;
+      bottom: -70px; right: -40px;
+      width: 240px; height: 240px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .watermark {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 110px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.1);
+      line-height: 1;
+      position: absolute;
+      top: 0; right: 0.75rem;
+      user-select: none;
+    }
+    .top-content { position: relative; z-index: 1; }
+    .request-line {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 0.5rem;
+    }
+    .host-name {
+      font-family: 'Pacifico', cursive;
+      font-size: 36px;
+      color: #fff;
+      margin-bottom: 0.4rem;
+      line-height: 1.2;
+    }
+    .invite-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 1.5rem;
+    }
+    .divider-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .divider-line {
+      width: 60px;
+      height: 0.5px;
+      background: rgba(255,255,255,0.4);
+    }
+    .divider-dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+    }
+
+    /* Body */
+    .invite-body { padding: 2.25rem 2.5rem; }
+
+    .pleasure-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px;
+      color: rgba(255,255,255,0.65);
+      text-align: center;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .pleasure-text em {
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* Event detail blocks */
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 2rem;
+    }
+    .detail-block {
+      background: rgba(255,255,255,0.05);
+      border: 0.5px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .detail-icon {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+    .detail-label {
+      font-size: 9px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 5px;
+    }
+    .detail-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+      line-height: 1.3;
+    }
+    .detail-sub {
+      font-size: 11px;
+      color: rgba(255,255,255,0.4);
+      margin-top: 3px;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 1.75rem;
+    }
+    .section-divider hr {
+      flex: 1;
+      border: none;
+      border-top: 0.5px solid rgba(255,255,255,0.1);
+    }
+    .section-divider span {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      white-space: nowrap;
+    }
+
+    /* Dress code */
+    .dress-code {
+      margin-bottom: 2rem;
+    }
+    .dress-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .dress-card {
+      background: rgba(255,255,255,0.05);
+      border: 0.5px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 1.1rem 1.2rem;
+    }
+    .dress-heading {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 0.5rem;
+    }
+    .dress-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.55;
+    }
+    .colour-chips {
+      display: flex;
+      gap: 6px;
+      margin-top: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .chip {
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 20px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    /* Accommodation */
+    .accom-card {
+      background: rgba(255,255,255,0.04);
+      border: 0.5px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .accom-intro {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+    .rate-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 1rem;
+    }
+    .rate-block {
+      background: rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      text-align: center;
+    }
+    .rate-label {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 4px;
+    }
+    .rate-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+    }
+    .rate-note {
+      font-size: 11px;
+      color: rgba(255,255,255,0.35);
+      margin-top: 2px;
+    }
+    .booking-note {
+      background: rgba(127,119,221,0.12);
+      border: 0.5px solid rgba(127,119,221,0.3);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 12.5px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.6;
+    }
+    .booking-note strong {
+      color: rgba(255,255,255,0.9);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .invite-footer {
+      text-align: center;
+      padding-top: 0.5rem;
+      border-top: 0.5px solid rgba(255,255,255,0.08);
+    }
+    .footer-name {
+      font-family: 'Pacifico', cursive;
+      font-size: 20px;
+      background: linear-gradient(135deg, #AFA9EC, #ED93B1, #FAC775);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.3rem;
+    }
+    .footer-sub {
+      font-size: 11px;
+      color: rgba(255,255,255,0.28);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 440px) {
+      .invite-body { padding: 1.75rem 1.5rem; }
+      .top-band { padding: 2rem 1.5rem 1.75rem; }
+      .host-name { font-size: 28px; }
+      .details-grid { grid-template-columns: 1fr 1fr; }
+      .dress-row { grid-template-columns: 1fr; }
+      .rate-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="invite">
+
+    <!-- Header -->
+    <div class="top-band">
+      <span class="watermark">50</span>
+      <div class="top-content">
+        <p class="request-line">Together with family &amp; friends</p>
+        <h1 class="host-name">Funto Akinbisehin</h1>
+        <p class="invite-tagline">celebrates her Fabulous Fiftieth</p>
+        <div class="divider-dots">
+          <div class="divider-line"></div>
+          <div class="divider-dot" style="background:#FAC775"></div>
+          <div class="divider-dot" style="background:rgba(255,255,255,0.8)"></div>
+          <div class="divider-dot" style="background:#ED93B1"></div>
+          <div class="divider-dot" style="background:#AFA9EC"></div>
+          <div class="divider-dot" style="background:#F0997B"></div>
+          <div class="divider-line"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="invite-body">
+
+      <p class="pleasure-text">
+        You are warmly invited to join in the celebration of<br/>
+        <em>a milestone birthday</em> — an evening of joy,<br/>
+        good company, and memories to last a lifetime.
+      </p>
+
+      <!-- Event details -->
+      <div class="details-grid">
+        <div class="detail-block">
+          <div class="detail-icon">📅</div>
+          <div class="detail-label">Date</div>
+          <div class="detail-value">Saturday<br/>25th July 2026</div>
+        </div>
+        <div class="detail-block">
+          <div class="detail-icon">🕕</div>
+          <div class="detail-label">Time</div>
+          <div class="detail-value">6:00 PM</div>
+          <div class="detail-sub">Until late</div>
+        </div>
+        <div class="detail-block">
+          <div class="detail-icon">📍</div>
+          <div class="detail-label">Venue</div>
+          <div class="detail-value">Coppid Beech Hotel</div>
+          <div class="detail-sub">Bracknell, UK</div>
+        </div>
+      </div>
+
+      <!-- Dress code -->
+      <div class="section-divider">
+        <hr/><span>Dress Code</span><hr/>
+      </div>
+      <div class="dress-code">
+        <div class="dress-row">
+          <div class="dress-card">
+            <div class="dress-heading">👗 Ladies</div>
+            <div class="dress-text">Wear your summer colours — bold, vibrant, and full of life.</div>
+          </div>
+          <div class="dress-card">
+            <div class="dress-heading">🤵 Gentlemen</div>
+            <div class="dress-text">Bring your colour through a pocket square. One touch of the Riviera is all you need.</div>
+            <div class="colour-chips">
+              <span class="chip" style="background:#1B4FBF;">Cobalt</span>
+              <span class="chip" style="background:#C25A35;">Terracotta</span>
+              <span class="chip" style="background:#D4537E;">Pink</span>
+              <span class="chip" style="background:#D4A017;color:#1a1a1a">Lemon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accommodation -->
+      <div class="section-divider">
+        <hr/><span>Accommodation</span><hr/>
+      </div>
+      <div class="accom-card">
+        <p class="accom-intro">
+          For those wishing to make a night of it, the Coppid Beech Hotel has reserved special rates exclusively for our guests.
+        </p>
+        <div class="rate-row">
+          <div class="rate-block">
+            <div class="rate-label">Single occupancy</div>
+            <div class="rate-price">£119</div>
+            <div class="rate-note">Bed &amp; Breakfast</div>
+          </div>
+          <div class="rate-block">
+            <div class="rate-label">Double / Twin</div>
+            <div class="rate-price">£129</div>
+            <div class="rate-note">Bed &amp; Breakfast</div>
+          </div>
+        </div>
+        <div class="booking-note">
+          To book, call Reservations on <strong>01344 303333</strong> and quote <strong>Funto Akinbisehin 25.07.26</strong> to receive the special rates.
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="invite-footer">
+        <div class="footer-name">Funto's Fabulous 50th</div>
+        <div class="footer-sub">25 · 07 · 2026 &nbsp;✦&nbsp; Coppid Beech Hotel</div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
