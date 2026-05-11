@@ -51,7 +51,6 @@
       to   { opacity: 1; transform: translateY(0); }
     }
 
-    /* Top band */
     .top-band {
       background: linear-gradient(135deg, #7F77DD 0%, #D4537E 55%, #D85A30 100%);
       padding: 2.75rem 2.5rem 2.25rem;
@@ -74,17 +73,6 @@
       width: 240px; height: 240px;
       background: rgba(255,255,255,0.05);
       border-radius: 50%;
-    }
-    .watermark {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: 110px;
-      font-weight: 300;
-      color: rgba(255,255,255,0.1);
-      line-height: 1;
-      position: absolute;
-      top: 0; right: 0.75rem;
-      user-select: none;
     }
     .top-content { position: relative; z-index: 1; }
     .request-line {
@@ -124,7 +112,6 @@
       border-radius: 50%;
     }
 
-    /* Body */
     .invite-body { padding: 2.25rem 2.5rem; }
 
     .pleasure-text {
@@ -140,7 +127,6 @@
       color: rgba(255,255,255,0.85);
     }
 
-    /* Event detail blocks */
     .details-grid {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
@@ -154,10 +140,7 @@
       padding: 1rem;
       text-align: center;
     }
-    .detail-icon {
-      font-size: 18px;
-      margin-bottom: 6px;
-    }
+    .detail-icon { font-size: 18px; margin-bottom: 6px; }
     .detail-label {
       font-size: 9px;
       letter-spacing: 2.5px;
@@ -176,6 +159,7 @@
       font-size: 11px;
       color: rgba(255,255,255,0.4);
       margin-top: 3px;
+      line-height: 1.5;
     }
 
     .section-divider {
@@ -197,10 +181,7 @@
       white-space: nowrap;
     }
 
-    /* Dress code */
-    .dress-code {
-      margin-bottom: 2rem;
-    }
+    .dress-code { margin-bottom: 2rem; }
     .dress-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -239,7 +220,6 @@
       color: #fff;
     }
 
-    /* Accommodation */
     .accom-card {
       background: rgba(255,255,255,0.04);
       border: 0.5px solid rgba(255,255,255,0.1);
@@ -298,7 +278,6 @@
       font-weight: 500;
     }
 
-    /* Footer */
     .invite-footer {
       text-align: center;
       padding-top: 0.5rem;
@@ -333,9 +312,7 @@
 <body>
   <div class="invite">
 
-    <!-- Header -->
     <div class="top-band">
-      <span class="watermark">50</span>
       <div class="top-content">
         <p class="request-line">Together with family &amp; friends</p>
         <h1 class="host-name">Funto Akinbisehin</h1>
@@ -360,7 +337,6 @@
         good company, and memories to last a lifetime.
       </p>
 
-      <!-- Event details -->
       <div class="details-grid">
         <div class="detail-block">
           <div class="detail-icon">📅</div>
@@ -377,11 +353,10 @@
           <div class="detail-icon">📍</div>
           <div class="detail-label">Venue</div>
           <div class="detail-value">Coppid Beech Hotel</div>
-          <div class="detail-sub">Bracknell, UK</div>
+          <div class="detail-sub">John Nike Way<br/>Bracknell, Berkshire<br/>RG12 8TF</div>
         </div>
       </div>
 
-      <!-- Dress code -->
       <div class="section-divider">
         <hr/><span>Dress Code</span><hr/>
       </div>
@@ -404,7 +379,6 @@
         </div>
       </div>
 
-      <!-- Accommodation -->
       <div class="section-divider">
         <hr/><span>Accommodation</span><hr/>
       </div>
@@ -429,7 +403,6 @@
         </div>
       </div>
 
-      <!-- Footer -->
       <div class="invite-footer">
         <div class="footer-name">Funto's Fabulous 50th</div>
         <div class="footer-sub">25 · 07 · 2026 &nbsp;✦&nbsp; Coppid Beech Hotel</div>
