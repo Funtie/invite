@@ -15,7 +15,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 2rem 1rem;
+      padding: 1rem;
     }
 
     body::before {
@@ -39,21 +39,22 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 580px;
+      max-width: 620px;
       background: rgba(255,255,255,0.03);
       border: 0.5px solid rgba(255,255,255,0.12);
-      border-radius: 24px;
+      border-radius: 20px;
       overflow: hidden;
       animation: fadeUp 0.8s ease both;
     }
     @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(30px); }
+      from { opacity: 0; transform: translateY(20px); }
       to   { opacity: 1; transform: translateY(0); }
     }
 
+    /* Header — tighter */
     .top-band {
       background: linear-gradient(135deg, #7F77DD 0%, #D4537E 55%, #D85A30 100%);
-      padding: 2.75rem 2.5rem 2.25rem;
+      padding: 1.6rem 2rem 1.4rem;
       text-align: center;
       position: relative;
       overflow: hidden;
@@ -61,251 +62,218 @@
     .top-band::before {
       content: '';
       position: absolute;
-      top: -50px; left: -50px;
-      width: 200px; height: 200px;
+      top: -40px; left: -40px;
+      width: 160px; height: 160px;
       background: rgba(255,255,255,0.07);
       border-radius: 50%;
     }
     .top-band::after {
       content: '';
       position: absolute;
-      bottom: -70px; right: -40px;
-      width: 240px; height: 240px;
+      bottom: -50px; right: -30px;
+      width: 180px; height: 180px;
       background: rgba(255,255,255,0.05);
       border-radius: 50%;
     }
     .top-content { position: relative; z-index: 1; }
     .request-line {
-      font-size: 10px;
+      font-size: 9px;
       letter-spacing: 4px;
       text-transform: uppercase;
       color: rgba(255,255,255,0.7);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.3rem;
     }
     .host-name {
       font-family: 'Pacifico', cursive;
-      font-size: 36px;
+      font-size: 30px;
       color: #fff;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.2rem;
       line-height: 1.2;
     }
     .invite-tagline {
       font-family: 'Cormorant Garamond', serif;
       font-style: italic;
-      font-size: 18px;
+      font-size: 15px;
       color: rgba(255,255,255,0.85);
-      margin-bottom: 1.5rem;
+      margin-bottom: 0.9rem;
     }
-    .divider-dots {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-    .divider-line {
-      width: 60px;
-      height: 0.5px;
-      background: rgba(255,255,255,0.4);
-    }
-    .divider-dot {
-      width: 5px; height: 5px;
-      border-radius: 50%;
-    }
+    .divider-dots { display: flex; align-items: center; justify-content: center; gap: 7px; }
+    .divider-line { width: 50px; height: 0.5px; background: rgba(255,255,255,0.4); }
+    .divider-dot { width: 5px; height: 5px; border-radius: 50%; }
 
-    .invite-body { padding: 2.25rem 2.5rem; }
+    /* Body */
+    .invite-body { padding: 1.25rem 1.75rem; }
 
     .pleasure-text {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 17px;
-      color: rgba(255,255,255,0.65);
+      font-size: 15px;
+      color: rgba(255,255,255,0.6);
       text-align: center;
-      line-height: 1.7;
-      margin-bottom: 2rem;
+      line-height: 1.6;
+      margin-bottom: 1.1rem;
     }
-    .pleasure-text em {
-      font-style: italic;
-      color: rgba(255,255,255,0.85);
+    .pleasure-text em { font-style: italic; color: rgba(255,255,255,0.82); }
+
+    /* Two-row layout: details + dress side by side */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 1rem;
     }
 
-    .details-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 2rem;
-    }
+    .details-col { display: flex; flex-direction: column; gap: 8px; }
     .detail-block {
       background: rgba(255,255,255,0.05);
       border: 0.5px solid rgba(255,255,255,0.1);
-      border-radius: 14px;
-      padding: 1rem;
-      text-align: center;
+      border-radius: 12px;
+      padding: 0.65rem 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
-    .detail-icon { font-size: 18px; margin-bottom: 6px; }
+    .detail-icon { font-size: 16px; flex-shrink: 0; }
     .detail-label {
-      font-size: 9px;
-      letter-spacing: 2.5px;
+      font-size: 8px;
+      letter-spacing: 2px;
       text-transform: uppercase;
       color: rgba(255,255,255,0.35);
-      margin-bottom: 5px;
+      margin-bottom: 2px;
     }
     .detail-value {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 15px;
+      font-size: 13.5px;
       font-weight: 600;
       color: rgba(255,255,255,0.9);
       line-height: 1.3;
     }
     .detail-sub {
-      font-size: 11px;
-      color: rgba(255,255,255,0.4);
-      margin-top: 3px;
-      line-height: 1.5;
-    }
-
-    .section-divider {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin: 0 0 1.75rem;
-    }
-    .section-divider hr {
-      flex: 1;
-      border: none;
-      border-top: 0.5px solid rgba(255,255,255,0.1);
-    }
-    .section-divider span {
       font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.3);
-      white-space: nowrap;
+      color: rgba(255,255,255,0.4);
+      line-height: 1.4;
     }
 
-    .dress-code { margin-bottom: 2rem; }
-    .dress-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    /* Dress col */
+    .dress-col { display: flex; flex-direction: column; gap: 8px; }
     .dress-card {
       background: rgba(255,255,255,0.05);
       border: 0.5px solid rgba(255,255,255,0.1);
-      border-radius: 14px;
-      padding: 1.1rem 1.2rem;
+      border-radius: 12px;
+      padding: 0.65rem 0.85rem;
+      flex: 1;
     }
-    .dress-heading {
-      font-size: 10px;
+    .section-label {
+      font-size: 8px;
       letter-spacing: 2.5px;
       text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      margin-bottom: 6px;
+    }
+    .dress-heading {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       color: rgba(255,255,255,0.35);
-      margin-bottom: 0.5rem;
+      margin-bottom: 4px;
     }
     .dress-text {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 15px;
-      color: rgba(255,255,255,0.82);
-      line-height: 1.55;
+      font-size: 13px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.5;
     }
-    .colour-chips {
-      display: flex;
-      gap: 6px;
-      margin-top: 0.6rem;
-      flex-wrap: wrap;
-    }
+    .colour-chips { display: flex; gap: 5px; margin-top: 5px; flex-wrap: wrap; }
     .chip {
-      font-size: 10px;
-      padding: 3px 8px;
+      font-size: 9px;
+      padding: 2px 7px;
       border-radius: 20px;
       font-weight: 500;
       color: #fff;
     }
 
+    /* Accommodation — compact single row */
     .accom-card {
       background: rgba(255,255,255,0.04);
       border: 0.5px solid rgba(255,255,255,0.1);
-      border-radius: 16px;
-      padding: 1.4rem 1.5rem;
-      margin-bottom: 2rem;
+      border-radius: 14px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1rem;
+    }
+    .accom-top {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items: start;
+      margin-bottom: 0.7rem;
     }
     .accom-intro {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 15px;
-      color: rgba(255,255,255,0.65);
-      line-height: 1.6;
-      margin-bottom: 1rem;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.55;
     }
     .rate-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 1rem;
+      display: flex;
+      gap: 6px;
     }
     .rate-block {
-      background: rgba(255,255,255,0.06);
-      border-radius: 10px;
-      padding: 0.75rem 1rem;
+      background: rgba(255,255,255,0.07);
+      border-radius: 8px;
+      padding: 0.5rem 0.75rem;
       text-align: center;
+      white-space: nowrap;
     }
     .rate-label {
-      font-size: 10px;
+      font-size: 8px;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       color: rgba(255,255,255,0.35);
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
     .rate-price {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 22px;
+      font-size: 18px;
       font-weight: 600;
       color: rgba(255,255,255,0.9);
     }
-    .rate-note {
-      font-size: 11px;
-      color: rgba(255,255,255,0.35);
-      margin-top: 2px;
-    }
+    .rate-note { font-size: 9px; color: rgba(255,255,255,0.35); }
     .booking-note {
       background: rgba(127,119,221,0.12);
       border: 0.5px solid rgba(127,119,221,0.3);
-      border-radius: 10px;
-      padding: 0.85rem 1rem;
-      font-size: 12.5px;
-      color: rgba(255,255,255,0.65);
-      line-height: 1.6;
+      border-radius: 8px;
+      padding: 0.6rem 0.85rem;
+      font-size: 11.5px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.55;
     }
-    .booking-note strong {
-      color: rgba(255,255,255,0.9);
-      font-weight: 500;
-    }
+    .booking-note strong { color: rgba(255,255,255,0.9); font-weight: 500; }
 
+    /* Footer */
     .invite-footer {
       text-align: center;
-      padding-top: 0.5rem;
+      padding-top: 0.75rem;
       border-top: 0.5px solid rgba(255,255,255,0.08);
     }
     .footer-name {
       font-family: 'Pacifico', cursive;
-      font-size: 20px;
+      font-size: 17px;
       background: linear-gradient(135deg, #AFA9EC, #ED93B1, #FAC775);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.2rem;
     }
     .footer-sub {
-      font-size: 11px;
+      font-size: 10px;
       color: rgba(255,255,255,0.28);
       letter-spacing: 1.5px;
       text-transform: uppercase;
     }
 
-    @media (max-width: 440px) {
-      .invite-body { padding: 1.75rem 1.5rem; }
-      .top-band { padding: 2rem 1.5rem 1.75rem; }
-      .host-name { font-size: 28px; }
-      .details-grid { grid-template-columns: 1fr 1fr; }
-      .dress-row { grid-template-columns: 1fr; }
-      .rate-row { grid-template-columns: 1fr; }
+    @media (max-width: 480px) {
+      .main-grid { grid-template-columns: 1fr; }
+      .accom-top { grid-template-columns: 1fr; }
+      .rate-row { justify-content: flex-start; }
     }
   </style>
 </head>
@@ -332,36 +300,41 @@
     <div class="invite-body">
 
       <p class="pleasure-text">
-        You are warmly invited to join in the celebration of<br/>
-        <em>a milestone birthday</em> — an evening of joy,<br/>
-        good company, and memories to last a lifetime.
+        You are warmly invited to join in the celebration of <em>a milestone birthday</em> —
+        an evening of joy, good company, and memories to last a lifetime.
       </p>
 
-      <div class="details-grid">
-        <div class="detail-block">
-          <div class="detail-icon">📅</div>
-          <div class="detail-label">Date</div>
-          <div class="detail-value">Saturday<br/>25th July 2026</div>
+      <div class="main-grid">
+        <!-- Left: event details -->
+        <div class="details-col">
+          <div class="detail-block">
+            <div class="detail-icon">📅</div>
+            <div>
+              <div class="detail-label">Date</div>
+              <div class="detail-value">Saturday, 25th July 2026</div>
+            </div>
+          </div>
+          <div class="detail-block">
+            <div class="detail-icon">🕕</div>
+            <div>
+              <div class="detail-label">Time</div>
+              <div class="detail-value">6:00 PM</div>
+              <div class="detail-sub">Until late</div>
+            </div>
+          </div>
+          <div class="detail-block">
+            <div class="detail-icon">📍</div>
+            <div>
+              <div class="detail-label">Venue</div>
+              <div class="detail-value">Coppid Beech Hotel</div>
+              <div class="detail-sub">John Nike Way<br/>Bracknell, Berkshire, RG12 8TF</div>
+            </div>
+          </div>
         </div>
-        <div class="detail-block">
-          <div class="detail-icon">🕕</div>
-          <div class="detail-label">Time</div>
-          <div class="detail-value">6:00 PM</div>
-          <div class="detail-sub">Until late</div>
-        </div>
-        <div class="detail-block">
-          <div class="detail-icon">📍</div>
-          <div class="detail-label">Venue</div>
-          <div class="detail-value">Coppid Beech Hotel</div>
-          <div class="detail-sub">John Nike Way<br/>Bracknell, Berkshire<br/>RG12 8TF</div>
-        </div>
-      </div>
 
-      <div class="section-divider">
-        <hr/><span>Dress Code</span><hr/>
-      </div>
-      <div class="dress-code">
-        <div class="dress-row">
+        <!-- Right: dress code -->
+        <div class="dress-col">
+          <div style="font-size:8px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:2px;">Dress Code</div>
           <div class="dress-card">
             <div class="dress-heading">👗 Ladies</div>
             <div class="dress-text">Wear your summer colours — bold, vibrant, and full of life.</div>
@@ -379,33 +352,31 @@
         </div>
       </div>
 
-      <div class="section-divider">
-        <hr/><span>Accommodation</span><hr/>
-      </div>
+      <!-- Accommodation -->
       <div class="accom-card">
-        <p class="accom-intro">
-          For those wishing to make a night of it, the Coppid Beech Hotel has reserved special rates exclusively for our guests.
-        </p>
-        <div class="rate-row">
-          <div class="rate-block">
-            <div class="rate-label">Single occupancy</div>
-            <div class="rate-price">£119</div>
-            <div class="rate-note">Bed &amp; Breakfast</div>
-          </div>
-          <div class="rate-block">
-            <div class="rate-label">Double / Twin</div>
-            <div class="rate-price">£129</div>
-            <div class="rate-note">Bed &amp; Breakfast</div>
+        <div class="accom-top">
+          <p class="accom-intro">Special accommodation rates reserved exclusively for our guests at the Coppid Beech Hotel.</p>
+          <div class="rate-row">
+            <div class="rate-block">
+              <div class="rate-label">Single</div>
+              <div class="rate-price">£119</div>
+              <div class="rate-note">B&amp;B</div>
+            </div>
+            <div class="rate-block">
+              <div class="rate-label">Double/Twin</div>
+              <div class="rate-price">£129</div>
+              <div class="rate-note">B&amp;B</div>
+            </div>
           </div>
         </div>
         <div class="booking-note">
-          To book, call Reservations on <strong>01344 303333</strong> and quote <strong>Funto Akinbisehin 25.07.26</strong> to receive the special rates.
+          Call Reservations on <strong>01344 303333</strong> and quote <strong>Funto Akinbisehin 25.07.26</strong> to receive the special rates.
         </div>
       </div>
 
       <div class="invite-footer">
         <div class="footer-name">Funto's Fabulous 50th</div>
-        <div class="footer-sub">25 · 07 · 2026 &nbsp;✦&nbsp; Coppid Beech Hotel</div>
+        <div class="footer-sub">25 · 07 · 2026 &nbsp;✦&nbsp; Coppid Beech Hotel, Bracknell</div>
       </div>
 
     </div>
